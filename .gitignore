@@ -1,0 +1,14 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+*.pdb
+
+# Binarios compilados a mano con rustc (cap. 1)
+ch01_getting_started/hello_world/main
+
+# macOS
+.DS_Store
+
+# Editores
+.idea/
+.vscode/
