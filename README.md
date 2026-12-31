@@ -11,7 +11,7 @@ Cada capítulo vive en su propia carpeta, con las crates tal como las nombra el 
 | # | Capítulo | Carpeta | Estado |
 |---|---|---|---|
 | 01 | Getting Started | [ch01_getting_started](ch01_getting_started/) | ✅ |
-| 02 | Programming a Guessing Game | [ch02_programming_a_guessing_game](ch02_programming_a_guessing_game/) | 🔄 |
+| 02 | Programming a Guessing Game | [ch02_programming_a_guessing_game](ch02_programming_a_guessing_game/) | ✅ |
 | 03 | Common Programming Concepts | `ch03_common_concepts` | ⬜ |
 | 04 | Understanding Ownership | `ch04_ownership` | ⬜ |
 | 05 | Using Structs to Structure Related Data | `ch05_structs` | ⬜ |
